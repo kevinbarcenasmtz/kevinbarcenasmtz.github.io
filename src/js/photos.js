@@ -137,6 +137,9 @@
   // Post body images (feed posts with embedded images)
   const postBody = document.querySelector(".post-body");
   if (postBody) {
-    postBody.querySelectorAll("img").forEach(imgToCanvas);
+    // Linked images keep their link behavior instead of the zoom lightbox.
+    postBody.querySelectorAll("img").forEach((img) => {
+      if (!img.closest("a")) imgToCanvas(img);
+    });
   }
 })();

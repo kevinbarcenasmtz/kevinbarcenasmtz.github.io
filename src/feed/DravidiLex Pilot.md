@@ -32,7 +32,8 @@ The `triage-ded` skill draws a specific distinction here:
 - **Parser-side fix** (changes what gets pulled out of the raw HTML) → the corpus is now stale and **does** need regenerating, because the old cleaned file doesn't reflect the fix.
 - **Matcher-side fix** (changes only how already-parsed Starling forms are compared against the DEDR corpus, e.g. normalization rules) → the corpus itself hasn't changed at all, so regenerating it would be a no-op ("zero-diff") and is explicitly skipped.
 
-![DravidiLex Triage Loop.excalidraw](DravidiLex%20Triage%20Loop.excalidraw)
+<a href="/img/DravidiLex%20Triage%20Loop.svg" target="_blank" rel="noopener" title="Click to open full size in a new tab"><img src="/img/DravidiLex%20Triage%20Loop.svg" alt="DravidiLex triage loop diagram"></a>
+<br><small><em>Click or tap the diagram to open it full size in a new tab.</em></small>
 
 I wanted to walk through a real skill invocation. In this example, two rows were flagged as mismatches during validation.
  
