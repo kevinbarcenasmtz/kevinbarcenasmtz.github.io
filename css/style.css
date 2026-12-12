@@ -660,6 +660,11 @@ a:hover {
   cursor: zoom-in;
 }
 
+.post-body a img {
+  max-width: 100%;
+  height: auto;
+}
+
 .img-zoom-overlay {
   display: none;
   position: fixed;
